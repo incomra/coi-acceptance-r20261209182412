@@ -1,0 +1,92 @@
+{
+  "exportedAt": "2026-12-09T18:25:01.424Z",
+  "items": [
+    {
+      "attachments": [],
+      "id": "98598",
+      "outcome": "excluded",
+      "placeholders": [],
+      "reason": "draft",
+      "space": null,
+      "title": "Draft notes r20261209182412",
+      "type": "page"
+    },
+    {
+      "attachments": [],
+      "id": "131125",
+      "outcome": "unsupported",
+      "placeholders": [],
+      "reason": "whiteboard content is not supported",
+      "space": null,
+      "title": "Planning board r20261209182412",
+      "type": "whiteboard"
+    },
+    {
+      "attachments": [],
+      "id": "458796",
+      "outcome": "exported",
+      "path": "content/ACC/458796-fleet-handbook-r20261209182412.md",
+      "placeholders": [],
+      "space": "ACC",
+      "title": "Fleet handbook r20261209182412",
+      "type": "page",
+      "version": 1
+    },
+    {
+      "attachments": [
+        {
+          "bytes": 4096,
+          "filename": "oversized.bin",
+          "outcome": "attachment-skipped",
+          "reason": "larger than maxAttachmentBytes (4096 > 2048)",
+          "url": "https://incomra-coi.atlassian.net/wiki/rest/api/content/458821/child/attachment/att458846/download"
+        },
+        {
+          "bytes": 26,
+          "filename": "small.txt",
+          "outcome": "copied",
+          "path": "content/ACC/attachments/458821/small.txt"
+        }
+      ],
+      "id": "458821",
+      "outcome": "exported",
+      "path": "content/ACC/458821-dispatch-rules-r20261209182412.md",
+      "placeholders": [
+        {
+          "line": 17,
+          "macro": "jira"
+        }
+      ],
+      "space": "ACC",
+      "title": "Dispatch rules r20261209182412",
+      "type": "page",
+      "version": 1
+    }
+  ],
+  "schemaVersion": 1,
+  "selection": {
+    "itemCount": 4,
+    "rules": [
+      "root:458796"
+    ]
+  },
+  "totals": {
+    "attachmentsCopied": 1,
+    "attachmentsSkipped": 1,
+    "blogPosts": {
+      "exported": 0,
+      "selected": 0
+    },
+    "comments": 0,
+    "excluded": 1,
+    "exported": 2,
+    "failed": 0,
+    "pages": {
+      "exported": 2,
+      "selected": 3
+    },
+    "placeholders": 1,
+    "selected": 4,
+    "unsupported": 1
+  }
+}
